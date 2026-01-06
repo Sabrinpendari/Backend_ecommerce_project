@@ -58,7 +58,7 @@ app.use(express.json())
 ////design an api
 
 app.get('/',(req,res)=>{
-    res.send('Backend project')
+    res.send('')
 })
 
 /
@@ -100,7 +100,7 @@ app.post('/products',async(req,res)=>{
     })
     let mailOptions={
       from:process.env.GMAIL_USER,
-      to:'chrohankumar@12345@gmail.com',
+      to:'sabrinpendari786@gmail.com',
       subject:'PRODUCT UPDATE',
       html:`A new product is added in our store`
     }
@@ -187,7 +187,7 @@ const usermodel = mongoose.model('users',userschema)
 
 
 
-//registration
+//registration api
 
 app.post('/register',async(req,res)=>{
   try{

@@ -58,7 +58,7 @@ app.use(express.json())
 ////design an api
 
 app.get('/',(req,res)=>{
-    res.send('Hello guys')
+    res.send('Backend project')
 })
 
 /
